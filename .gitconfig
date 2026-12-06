@@ -1,0 +1,6 @@
+[user]
+	name = Deva Masuda
+	email = deva13-sudo@users.noreply.github.com
+[alias]
+	st = status -sb
+	co = checkout
